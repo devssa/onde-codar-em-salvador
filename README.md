@@ -3,6 +3,8 @@
 > **Divulgação de vagas para devs em Salvador e região metropolitana via _issues_ do Github**
 >> #### [Portal](https://codar.app) | [Podcast](https://github.com/devssa/bora-codar/issues) | [Vagas](https://github.com/devssa/onde-codar-em-salvador/issues) | [Devs](https://github.com/devssa/me-contrata/issues) | [Artigos](https://github.com/devssa/partiu-codar/issues) | [Telegram](https://t.me/c0d45) 
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/devssa/onde-codar-em-salvador). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 ### Cadastrando uma vaga
 
 1. Abra uma **issue** e, no titulo desta _issue_, coloque a tecnologia entre colchetes seguido do nome da vaga e nome da empresa.
